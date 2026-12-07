@@ -43,7 +43,7 @@
     "pbf": "^3.3.0"
   },
   "devDependencies": {
-    "@playwright/test": "^1.65.1",
+    "@playwright/test": "^1.65.2",
     "eslint": "^10.14.0"
   }
 }
