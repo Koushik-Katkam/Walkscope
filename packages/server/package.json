@@ -17,7 +17,7 @@
     "@fastify/rate-limit": "^11.2.2",
     "@walking-companion/core": "*",
     "fastify": "^5.12.8",
-    "ioredis": "^6.0.0"
+    "ioredis": "^6.1.1"
   },
   "devDependencies": {
     "@types/node": "^20.11.24",
